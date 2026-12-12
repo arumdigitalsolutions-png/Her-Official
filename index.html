@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Her Official — All Things Beauty | Preview Catalog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-pink: #fff0f6;
+      --bg-card: #ffffff;
+      --bg-blush: #ffe0ed;
+      --hot-pink: #e60073;
+      --magenta: #b8005c;
+      --berry: #5c0f36;
+      --ink: #1b0d14;
+      --ink-muted: #694b5a;
+      --border: #f5c2d9;
+      --sale-bg: #ffe4f1;
+      --sale-text: #a80054;
+      --radius: 18px;
+      --shadow: 0 12px 28px rgba(230, 0, 115, 0.09);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(255, 133, 194, 0.25), transparent 45%),
+        radial-gradient(circle at top right, rgba(230, 0, 115, 0.14), transparent 40%),
+        var(--bg-pink);
+      color: var(--ink);
+      line-height: 1.45;
+      padding-bottom: 108px;
+    }
+
+    .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    /* Top Brand Bar */
+    .topbar {
+      background: #170810;
+      color: #ffd6ea;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 8px 14px;
+      border-bottom: 1px solid rgba(255, 102, 178, 0.3);
+    }
+
+    /* Banner Hero */
+    .hero-wrap {
+      max-width: 820px;
+      margin: 14px auto 0;
+      padding: 0 14px;
+    }
+
+    .banner-frame {
+      position: relative;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 2px solid var(--hot-pink);
+      box-shadow: 0 14px 34px rgba(230, 0, 115, 0.16);
+      background: #2b0a1b;
+    }
+
+    .banner-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Brand Identity Header */
+    .brand-bar {
+      max-width: 820px;
+      margin: 16px auto 6px;
+      padding: 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-badge {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid var(--hot-pink);
+      box-shadow: 0 6px 18px rgba(230, 0, 115, 0.2);
+      flex-shrink: 0;
+      background: #ffc8e0;
+    }
+
+    .logo-badge img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .brand-meta h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--ink);
+    }
+
+    .brand-meta p {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--magenta);
+      margin-top: 2px;
+    }
+
+    .brand-meta .handles {
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 12px 14px 20px;
+    }
+
+    .section-block {
+      margin-top: 22px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid var(--border);
+    }
+
+    .section-head h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.48rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .section-tag {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--bg-blush);
+      color: var(--magenta);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Strict 2-items-per-row Grid */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: var(--hot-pink);
+      transform: translateY(-2px);
+    }
+
+    .img-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: var(--bg-blush);
+      overflow: hidden;
+    }
+
+    .img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 4px 9px;
+      border-radius: 999px;
+      z-index: 2;
+    }
+
+    .badge-hot {
+      background: var(--hot-pink);
+      color: #fff;
+    }
+
+    .badge-stock {
+      background: #170810;
+      color: #ff99cc;
+      border: 1px solid #ff66b2;
+    }
+
+    .card-body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    /* Price ABOVE Item Title */
+    .price-line {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .price-now {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--hot-pink);
+    }
+
+    .price-was {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      text-decoration: line-through;
+    }
+
+    .price-tier-note {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: var(--magenta);
+      background: var(--sale-bg);
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .item-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+      line-height: 1.25;
+    }
+
+    .item-specs {
+      font-size: 0.73rem;
+      color: var(--ink-muted);
+      margin-bottom: 8px;
+    }
+
+    .tier-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 10px;
+    }
+
+    .pill {
+      font-family: inherit;
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-pink);
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .pill.active {
+      background: var(--hot-pink);
+      border-color: var(--hot-pink);
+      color: #fff;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .btn-add {
+      width: 100%;
+      background: linear-gradient(135deg, var(--hot-pink), var(--magenta));
+      color: #fff;
+      border: none;
+      border-radius: 11px;
+      padding: 9px 10px;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(230, 0, 115, 0.25);
+    }
+
+    .btn-add:hover {
+      filter: brightness(1.06);
+    }
+
+    .qty-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-blush);
+      border: 1.5px solid var(--hot-pink);
+      border-radius: 11px;
+      overflow: hidden;
+    }
+
+    .qty-btn {
+      width: 34px;
+      height: 34px;
+      border: none;
+      background: transparent;
+      color: var(--ink);
+      font-size: 1.05rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .qty-btn:hover {
+      background: rgba(230, 0, 115, 0.14);
+    }
+
+    .qty-num {
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    /* Eyelash Extensions Section */
+    .lash-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .lash-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .lash-top p {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    .lash-loc {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--magenta);
+      background: var(--bg-blush);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .lash-rows {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    @media (max-width: 580px) {
+      .lash-rows {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .lash-item {
+      background: var(--bg-pink);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .lash-name {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .lash-rates {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--magenta);
+      margin-top: 2px;
+    }
+
+    .lash-btns {
+      display: flex;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .lash-btn {
+      font-family: inherit;
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 6px 8px;
+      border-radius: 9px;
+      border: 1px solid var(--hot-pink);
+      background: #fff;
+      color: var(--hot-pink);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .lash-btn.for2 {
+      background: var(--hot-pink);
+      color: #fff;
+    }
+
+    .lash-btn:hover {
+      filter: brightness(0.96);
+    }
+
+    .poster-toggle-wrap {
+      margin-top: 14px;
+      text-align: center;
+    }
+
+    .poster-toggle-btn {
+      background: var(--bg-blush);
+      border: 1px solid var(--hot-pink);
+      color: var(--magenta);
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .poster-box {
+      display: none;
+      margin-top: 12px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1.5px solid var(--border);
+    }
+
+    .poster-box.open {
+      display: block;
+    }
+
+    .poster-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Fixed Bottom Oval Bag Bubble */
+    .bag-bubble {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #170810;
+      color: #fff;
+      border: 2px solid var(--hot-pink);
+      border-radius: 999px;
+      padding: 12px 22px;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      box-shadow: 0 12px 30px rgba(23, 8, 16, 0.35);
+      cursor: pointer;
+      z-index: 90;
+      white-space: nowrap;
+      transition: transform 0.2s ease;
+    }
+
+    .bag-bubble:hover {
+      transform: translateX(-50%) translateY(-2px);
+    }
+
+    .bag-pill-count {
+      background: var(--hot-pink);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 800;
+      min-width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 6px;
+    }
+
+    .bag-pill-text {
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .bag-pill-total {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #ff99cc;
+      padding-left: 8px;
+      border-left: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    /* Bag Modal */
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      background: rgba(23, 8, 16, 0.65);
+      backdrop-filter: blur(3px);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 100;
+    }
+
+    .modal-bg.open {
+      display: flex;
+    }
+
+    @media (min-width: 600px) {
+      .modal-bg {
+        align-items: center;
+        padding: 16px;
+      }
+    }
+
+    .modal-sheet {
+      background: var(--bg-card);
+      width: 100%;
+      max-width: 480px;
+      border-radius: 22px 22px 0 0;
+      padding: 20px 18px 24px;
+      max-height: 88vh;
+      overflow-y: auto;
+      border-top: 3px solid var(--hot-pink);
+    }
+
+    @media (min-width: 600px) {
+      .modal-sheet {
+        border-radius: 22px;
+        border: 2px solid var(--border);
+      }
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+
+    .modal-head h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+    }
+
+    .close-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: none;
+      background: var(--bg-blush);
+      color: var(--ink);
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .bag-items {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 14px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 24px 12px;
+      color: var(--ink-muted);
+      font-size: 0.85rem;
+    }
+
+    .bag-line {
+      background: var(--bg-pink);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .bag-line-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .bag-line-sub {
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .bag-line-ctrl {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .mini-ctrl {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .subtotal-box {
+      background: var(--bg-pink);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 14px;
+    }
+
+    .sub-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      margin-bottom: 4px;
+    }
+
+    .sub-row.grand {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--hot-pink);
+      padding-top: 6px;
+      margin-top: 6px;
+      border-top: 1px solid var(--border);
+    }
+
+    .modal-btns {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .wa-btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: #1a7f42;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 13px;
+      border-radius: 12px;
+    }
+
+    .wa-btn:hover {
+      background: #146635;
+    }
+
+    .copy-btn {
+      background: var(--bg-blush);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 11px;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">Her Official • All Things Beauty • By Mmabathoraphela</div>
+
+  <div class="hero-wrap">
+    <div class="banner-frame">
+      <img src="IMG_5039.jpg" alt="Her Official Banner" />
+    </div>
+  </div>
+
+  <header class="brand-bar">
+    <div class="logo-badge">
+      <img src="IMG_5034.jpg" alt="Her Official Logo" />
+    </div>
+    <div class="brand-meta">
+      <h1>Her Official</h1>
+      <p>All Things Beauty</p>
+      <div class="handles">IG &amp; TikTok: @herofficial012 • FB: Herofficial</div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Featured Hair & Her Official + Stock Prices (Strict 2-per-row Grid) -->
+    <section class="section-block">
+      <div class="section-head">
+        <h2>Hair &amp; Lipgloss Drops</h2>
+        <span class="section-tag">Pink &amp; Bold</span>
+      </div>
+      <div class="grid-2" id="featuredGrid"></div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-head">
+        <h2>Her Official &amp; Stock Prices</h2>
+        <span class="section-tag">5+ Stock Deal</span>
+      </div>
+      <div class="grid-2" id="glossStockGrid"></div>
+    </section>
+
+    <!-- Eyelash Extensions Section (from Cluster Lashes Price List poster) -->
+    <section class="section-block">
+      <div class="section-head">
+        <h2>Eyelash Extensions</h2>
+        <span class="section-tag">Cluster Lashes</span>
+      </div>
+      <div class="lash-card">
+        <div class="lash-top">
+          <p>Tap a single set or "For 2" bundle to add to your WhatsApp bag/booking.</p>
+          <span class="lash-loc">38 Richmond Avenue • 061 746 7359</span>
+        </div>
+        <div class="lash-rows" id="lashRows"></div>
+        <div class="poster-toggle-wrap">
+          <button type="button" class="poster-toggle-btn" id="toggleLashPoster">View Cluster Lashes Price List Poster</button>
+          <div class="poster-box" id="lashPosterBox">
+            <img src="IMG_5035.jpg" alt="Her Official Cluster Lashes Price List" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Fixed Bottom Oval Order Bag Bubble -->
+  <button type="button" class="bag-bubble" id="openBagBtn">
+    <span class="bag-pill-count" id="bagPillCount">0</span>
+    <span class="bag-pill-text">Bag</span>
+    <span class="bag-pill-total" id="bagPillTotal">R0</span>
+  </button>
+
+  <!-- Order Bag Modal -->
+  <div class="modal-bg" id="bagModal">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h3>Her Official Order Bag</h3>
+        <button type="button" class="close-btn" id="closeBagBtn" aria-label="Close">✕</button>
+      </div>
+      <div class="bag-items" id="bagItemsContainer"></div>
+      <div class="subtotal-box">
+        <div class="sub-row">
+          <span>Items in Bag</span>
+          <span id="modalCount">0</span>
+        </div>
+        <div class="sub-row grand">
+          <span>Subtotal</span>
+          <span id="modalTotal">R0</span>
+        </div>
+      </div>
+      <div class="modal-btns">
+        <a href="https://wa.me/27617467359" target="_blank" rel="noopener" class="wa-btn" id="waSendBtn">
+          Send on WhatsApp
+        </a>
+        <button type="button" class="copy-btn" id="copySummaryBtn">Copy Order Summary</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_NUM = "27617467359";
+
+    const MAIN_ITEMS = [
+      {
+        id: "blondie-wig",
+        section: "Hair section",
+        grid: "featured",
+        title: "Blondie 🤍",
+        specs: "13x6 • 28 inch • Human blend",
+        image: "IMG_5038.jpg",
+        badge: "Hair",
+        badgeType: "hot",
+        basePrice: 550,
+        wasPrice: null,
+        tiers: null
+      },
+      {
+        id: "glow-lipgloss",
+        section: "Her Official section",
+        grid: "featured",
+        title: "Glow 🪩",
+        specs: "Glitter lipgloss",
+        image: "IMG_5037.jpg",
+        badge: "Her Official",
+        badgeType: "hot",
+        basePrice: 25,
+        wasPrice: null,
+        tiers: null
+      },
+      {
+        id: "absolute-lipgloss",
+        section: "Stock prices section",
+        grid: "stock",
+        title: "Absolute Lipgloss",
+        specs: "Stock price: R10 each for 5+ (was R15)",
+        image: "IMG_5036.jpg",
+        badge: "Stock Price",
+        badgeType: "stock",
+        basePrice: 15,
+        wasPrice: 15,
+        tiers: [
+          { label: "1–4 pcs (R15 ea)", unitPrice: 15, minQty: 1 },
+          { label: "5+ Stock (R10 ea)", unitPrice: 10, minQty: 5 }
+        ]
+      }
+    ];
+
+    const LASH_ITEMS = [
+      { id: "lash-natural", name: "Natural", singlePrice: 90, pairPrice: 150 },
+      { id: "lash-classic", name: "Classic", singlePrice: 110, pairPrice: 190 },
+      { id: "lash-anime", name: "Anime", singlePrice: 120, pairPrice: 210 },
+      { id: "lash-natural-wispy", name: "Natural Wispy", singlePrice: 130, pairPrice: 230 },
+      { id: "lash-cat-eye", name: "Cat Eye", singlePrice: 160, pairPrice: 290 },
+      { id: "lash-wispy-cat-eye", name: "Wispy Cat Eye", singlePrice: 180, pairPrice: 330 },
+      { id: "lash-volume-cat-eye", name: "Volume Cat Eye", singlePrice: 200, pairPrice: 370 },
+      { id: "lash-bottom", name: "Bottom Lashes", singlePrice: 35, pairPrice: null }
+    ];
+
+    // selectedTierIndex per stock item
+    const selectedTier = { "absolute-lipgloss": 1 };
+    // bag entries keyed by entryId -> { id, label, unitPrice, qty }
+    const bag = {};
+
+    function formatR(val) {
+      return "R" + Number(val).toLocaleString("en-ZA");
+    }
+
+    function getMainItemUnitPrice(item, qty) {
+      if (item.id === "absolute-lipgloss") {
+        const activeTier = selectedTier[item.id] ?? 1;
+        if (activeTier === 1 || qty >= 5) {
+          return 10;
+        }
+        return 15;
+      }
+      return item.basePrice;
+    }
+
+    function getMainItemQty(itemId) {
+      return bag[itemId] ? bag[itemId].qty : 0;
+    }
+
+    function renderGrids() {
+      const featuredGrid = document.getElementById("featuredGrid");
+      const glossStockGrid = document.getElementById("glossStockGrid");
+
+      featuredGrid.innerHTML = MAIN_ITEMS.filter((i) => i.grid === "featured").map(renderMainCard).join("");
+      glossStockGrid.innerHTML = MAIN_ITEMS.filter((i) => i.grid === "stock").map(renderMainCard).join("");
+    }
+
+    function renderMainCard(item) {
+      const qty = getMainItemQty(item.id);
+      const unitPrice = getMainItemUnitPrice(item, Math.max(qty, 1));
+      const isStockDiscount = item.id === "absolute-lipgloss" && unitPrice === 10;
+      const showWas = item.wasPrice && unitPrice < item.wasPrice;
+
+      const badgeHtml = item.badge
+        ? `<span class="badge ${item.badgeType === "stock" ? "badge-stock" : "badge-hot"}">${item.badge}</span>`
+        : "";
+
+      const tiersHtml = item.tiers
+        ? `<div class="tier-pills">
+            ${item.tiers.map((t, idx) => {
+              const active = (selectedTier[item.id] ?? 1) === idx;
+              return `<button type="button" class="pill ${active ? "active" : ""}" onclick="selectTier('${item.id}', ${idx}, ${t.minQty})">${t.label}</button>`;
+            }).join("")}
+           </div>`
+        : "";
+
+      const stockNoteHtml = item.id === "absolute-lipgloss"
+        ? `<span class="price-tier-note">${isStockDiscount ? "5+ Stock Rate" : "Single Rate"}</span>`
+        : "";
+
+      const actionHtml = qty === 0
+        ? `<button type="button" class="btn-add" onclick="addMainItem('${item.id}')">+ Add to Bag</button>`
+        : `<div class="qty-box">
+             <button type="button" class="qty-btn" onclick="changeQty('${item.id}', -1)">−</button>
+             <span class="qty-num">${qty}</span>
+             <button type="button" class="qty-btn" onclick="changeQty('${item.id}', 1)">+</button>
+           </div>`;
+
+      return `
+        <article class="card">
+          <div class="img-wrap">
+            ${badgeHtml}
+            <img src="${item.image}" alt="${item.title}" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <div class="price-line">
+              <span class="price-now">${formatR(unitPrice)}</span>
+              ${showWas ? `<span class="price-was">${formatR(item.wasPrice)}</span>` : ""}
+              ${stockNoteHtml}
+            </div>
+            <h3 class="item-title">${item.title}</h3>
+            <div class="item-specs">${item.specs}</div>
+            ${tiersHtml}
+            <div class="card-footer">
+              ${actionHtml}
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderLashes() {
+      const lashRows = document.getElementById("lashRows");
+      lashRows.innerHTML = LASH_ITEMS.map((lash) => {
+        const rateText = lash.pairPrice
+          ? `${formatR(lash.singlePrice)} pp • ${formatR(lash.pairPrice)} for 2`
+          : `${formatR(lash.singlePrice)} each`;
+
+        const pairBtn = lash.pairPrice
+          ? `<button type="button" class="lash-btn for2" onclick="addLash('${lash.id}', 'for2')">For 2 (${formatR(lash.pairPrice)})</button>`
+          : "";
+
+        return `
+          <div class="lash-item">
+            <div>
+              <div class="lash-name">${lash.name}</div>
+              <div class="lash-rates">${rateText}</div>
+            </div>
+            <div class="lash-btns">
+              <button type="button" class="lash-btn" onclick="addLash('${lash.id}', 'single')">+ ${formatR(lash.singlePrice)}</button>
+              ${pairBtn}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    window.selectTier = function(itemId, tierIdx, minQty) {
+      selectedTier[itemId] = tierIdx;
+      if (bag[itemId] && minQty === 5 && bag[itemId].qty < 5) {
+        bag[itemId].qty = 5;
+      }
+      syncMainBagEntry(itemId);
+      renderGrids();
+      updateBag();
+    };
+
+    window.addMainItem = function(itemId) {
+      const item = MAIN_ITEMS.find((i) => i.id === itemId);
+      if (!item) return;
+      const startQty = (item.id === "absolute-lipgloss" && (selectedTier[item.id] ?? 1) === 1) ? 5 : 1;
+      bag[itemId] = {
+        id: item.id,
+        title: `${item.title} (${item.section})`,
+        qty: startQty,
+        unitPrice: getMainItemUnitPrice(item, startQty)
+      };
+      renderGrids();
+      updateBag();
+    };
+
+    function syncMainBagEntry(itemId) {
+      const item = MAIN_ITEMS.find((i) => i.id === itemId);
+      if (!item || !bag[itemId]) return;
+      bag[itemId].unitPrice = getMainItemUnitPrice(item, bag[itemId].qty);
+    }
+
+    window.addLash = function(lashId, mode) {
+      const lash = LASH_ITEMS.find((l) => l.id === lashId);
+      if (!lash) return;
+      const isPair = mode === "for2" && lash.pairPrice;
+      const entryId = `${lash.id}-${isPair ? "pair" : "single"}`;
+      const unitPrice = isPair ? lash.pairPrice : lash.singlePrice;
+      const label = isPair
+        ? `${lash.name} Cluster Lashes (Bundle for 2)`
+        : `${lash.name} Cluster Lashes (1 Set)`;
+
+      if (bag[entryId]) {
+        bag[entryId].qty += 1;
+      } else {
+        bag[entryId] = {
+          id: entryId,
+          title: label,
+          qty: 1,
+          unitPrice
+        };
+      }
+      updateBag();
+    };
+
+    window.changeQty = function(entryId, delta) {
+      if (!bag[entryId]) return;
+      const next = bag[entryId].qty + delta;
+      if (next <= 0) {
+        delete bag[entryId];
+      } else {
+        bag[entryId].qty = next;
+        syncMainBagEntry(entryId);
+      }
+      renderGrids();
+      updateBag();
+    };
+
+    function buildOrderMessage() {
+      const entries = Object.values(bag);
+      if (!entries.length) {
+        return "Hi Her Official! I'd like to check availability / book with you.";
+      }
+      let total = 0;
+      const lines = entries.map((e) => {
+        const lineSum = e.unitPrice * e.qty;
+        total += lineSum;
+        return `• ${e.qty}x ${e.title} (${formatR(e.unitPrice)} ea) — ${formatR(lineSum)}`;
+      });
+      return [
+        "Hi Her Official! Here is my order/booking summary:",
+        "",
+        ...lines,
+        "",
+        `Subtotal: ${formatR(total)}`
+      ].join("\n");
+    }
+
+    function updateBag() {
+      const entries = Object.values(bag);
+      let count = 0;
+      let total = 0;
+
+      entries.forEach((e) => {
+        count += e.qty;
+        total += e.qty * e.unitPrice;
+      });
+
+      document.getElementById("bagPillCount").textContent = count;
+      document.getElementById("bagPillTotal").textContent = formatR(total);
+      document.getElementById("modalCount").textContent = count;
+      document.getElementById("modalTotal").textContent = formatR(total);
+
+      const box = document.getElementById("bagItemsContainer");
+      if (!entries.length) {
+        box.innerHTML = `<div class="empty-state">Your bag is empty. Add hair, lipgloss, or cluster lashes to build your order.</div>`;
+      } else {
+        box.innerHTML = entries.map((e) => `
+          <div class="bag-line">
+            <div>
+              <div class="bag-line-title">${e.title}</div>
+              <div class="bag-line-sub">${formatR(e.unitPrice)} each • Line: ${formatR(e.unitPrice * e.qty)}</div>
+            </div>
+            <div class="bag-line-ctrl">
+              <button type="button" class="mini-ctrl" onclick="changeQty('${e.id}', -1)">−</button>
+              <span class="qty-num">${e.qty}</span>
+              <button type="button" class="mini-ctrl" onclick="changeQty('${e.id}', 1)">+</button>
+            </div>
+          </div>
+        `).join("");
+      }
+
+      document.getElementById("waSendBtn").href = `https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent(buildOrderMessage())}`;
+    }
+
+    const bagModal = document.getElementById("bagModal");
+    document.getElementById("openBagBtn").addEventListener("click", () => bagModal.classList.add("open"));
+    document.getElementById("closeBagBtn").addEventListener("click", () => bagModal.classList.remove("open"));
+    bagModal.addEventListener("click", (e) => {
+      if (e.target === bagModal) bagModal.classList.remove("open");
+    });
+
+    const copyBtn = document.getElementById("copySummaryBtn");
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(buildOrderMessage());
+        copyBtn.textContent = "Copied!";
+        setTimeout(() => { copyBtn.textContent = "Copy Order Summary"; }, 1800);
+      } catch (err) {
+        copyBtn.textContent = "Copy failed";
+      }
+    });
+
+    document.getElementById("toggleLashPoster").addEventListener("click", function() {
+      const box = document.getElementById("lashPosterBox");
+      const open = box.classList.toggle("open");
+      this.textContent = open ? "Hide Cluster Lashes Price List Poster" : "View Cluster Lashes Price List Poster";
+    });
+
+    renderGrids();
+    renderLashes();
+    updateBag();
+  </script>
+</body>
+</html>
